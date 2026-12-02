@@ -13,16 +13,38 @@ An AI-assisted medical imaging project for 3D cardiac reconstruction, cardiac fe
 - Integrated Python backend and web interface
 
 ## 🛠️ Technologies
-
 - Python
+- FastAPI
 - PyTorch
-- TensorFlow
-- OpenCV
 - NumPy
-- React.js
+- NiBabel
+- scikit-image
+- scikit-learn
+- Trimesh
+- React
 - JavaScript
-- Node.js
-- Express.js
+- Three.js
+- Vite
+
+
+## 📸 Screenshots
+
+### 3D Heart Visualization
+
+![3D Heart Model](screenshots/heart-model.png)
+
+### Cardiac Feature Analysis
+
+![Feature Analysis 1](screenshots/feature-analysis-1.png)
+
+![Feature Analysis 2](screenshots/feature-analysis-2.png)
+
+![Feature Analysis 3](screenshots/feature-analysis-3.png)
+
+### Septal Defect Screening
+
+![Septal Defect Screening](screenshots/septal-defect-screening.png)
+
 
 ## 🏗️ Project Structure
 
@@ -38,5 +60,3 @@ Digital-3D-Heart-Modelling/
 ├── visualization/
 ├── website/
 ├── screenshots/
-├── main.py
-└── requirements.txt
